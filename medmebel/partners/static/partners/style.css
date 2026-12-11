@@ -1,0 +1,28 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: Arial, sans-serif; background: #F5F3EF; color: #2B2B2B; padding: 24px; }
+.header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 24px; }
+.logo { background: #6B4F3A; color: #FFFFFF; padding: 8px 16px; border-radius: 6px; font-size: 14px; }
+h1 { font-size: 22px; }
+.btn { display: inline-block; padding: 8px 16px; border-radius: 6px; text-decoration: none; font-size: 14px; cursor: pointer; border: 1px solid #6B4F3A; }
+.btn-primary { background: #6B4F3A; color: #FFFFFF; }
+.btn-secondary { background: #FFFFFF; color: #6B4F3A; }
+.card { background: #FFFFFF; border: 1px solid #D9D2C7; border-radius: 8px; padding: 16px; margin-bottom: 16px; }
+.card-title { font-size: 15px; margin-bottom: 8px; display: flex; justify-content: space-between; }
+.card-discount { color: #6B4F3A; font-size: 18px; }
+.card-row { font-size: 13px; color: #2B2B2B; margin-bottom: 4px; }
+.card-row.muted { color: #7A7A7A; }
+.card-actions { text-align: right; margin-top: 8px; }
+.card-actions a { color: #6B4F3A; font-size: 13px; text-decoration: none; }
+.form-field { margin-bottom: 16px; }
+.form-field label { display: block; font-size: 13px; color: #2B2B2B; margin-bottom: 6px; }
+.form-field input, .form-field select { width: 100%; padding: 8px; border: 1px solid #D9D2C7; border-radius: 4px; font-size: 14px; background: #FFFFFF; }
+.form-actions { display: flex; gap: 12px; margin-top: 16px; }
+.messages { margin-bottom: 16px; }
+.message { padding: 10px 16px; border-radius: 6px; margin-bottom: 8px; font-size: 14px; }
+.message.success { background: #D9EAD9; color: #3C8C5A; }
+.message.error { background: #F5D6D6; color: #B23B3B; }
+.message.warning { background: #F5EFD6; color: #C9A227; }
+table { width: 100%; border-collapse: collapse; background: #FFFFFF; border: 1px solid #D9D2C7; border-radius: 8px; overflow: hidden; }
+th { background: #F5F3EF; text-align: left; padding: 10px; font-size: 13px; }
+td { padding: 10px; font-size: 13px; border-top: 1px solid #D9D2C7; }
+.back-link { display: inline-block; margin-top: 16px; color: #6B4F3A; text-decoration: none; font-size: 14px; }

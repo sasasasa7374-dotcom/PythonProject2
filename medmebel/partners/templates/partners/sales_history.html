@@ -1,0 +1,33 @@
+{% extends 'partners/base.html' %}
+{% block title %}История реализации — {{ partner.name }}{% endblock %}
+{% block content %}
+<div class="header">
+    <div style="display:flex;align-items:center;gap:16px;">
+        <span class="logo">МедМебель</span>
+        <h1>История реализации — {{ partner.name }}</h1>
+    </div>
+</div>
+
+<table>
+    <thead>
+        <tr>
+            <th>Наименование продукции</th>
+            <th>Количество</th>
+            <th>Дата продажи</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for s in sales %}
+        <tr>
+            <td>{{ s.product.name }}</td>
+            <td>{{ s.quantity }}</td>
+            <td>{{ s.sale_date|date:"d.m.Y" }}</td>
+        </tr>
+        {% empty %}
+        <tr><td colspan="3">Реализации пока нет</td></tr>
+        {% endfor %}
+    </tbody>
+</table>
+
+<a href="{% url 'partner_list' %}" class="back-link">← Назад</a>
+{% endblock %}

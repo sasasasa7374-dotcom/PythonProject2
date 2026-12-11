@@ -1,0 +1,33 @@
+{% extends 'partners/base.html' %}
+{% block title %}Партнёры — МедМебель{% endblock %}
+{% block content %}
+<div class="header">
+    <div style="display:flex;align-items:center;gap:16px;">
+        <span class="logo">МедМебель</span>
+        <h1>Партнёры</h1>
+    </div>
+    <div style="display:flex;gap:8px;">
+        <a href="{% url 'partner_create' %}" class="btn btn-primary">+ Добавить</a>
+        <a href="{% url 'seed_demo' %}" class="btn btn-secondary">Заполнить демо-данными</a>
+    </div>
+</div>
+
+{% for p in partners %}
+<div class="card">
+    <div class="card-title">
+        <span>{{ p.partner_type }} | {{ p.name }}</span>
+        <span class="card-discount">{{ p.discount }} %</span>
+    </div>
+    <div class="card-row">Директор: {{ p.director_full_name|default:"—" }}</div>
+    <div class="card-row muted">{{ p.phone|default:"—" }}</div>
+    <div class="card-row muted">Рейтинг: {{ p.rating }}</div>
+    <div class="card-actions">
+        <a href="{% url 'partner_edit' p.pk %}">Редактировать</a>
+        &nbsp;|&nbsp;
+        <a href="{% url 'sales_history' p.pk %}">История реализации</a>
+    </div>
+</div>
+{% empty %}
+<p>Партнёров пока нет. Нажмите «Заполнить демо-данными».</p>
+{% endfor %}
+{% endblock %}

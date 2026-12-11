@@ -1,0 +1,15 @@
+{% extends 'partners/base.html' %}
+{% block title %}Расчёт материала{% endblock %}
+{% block content %}
+<div class="header">
+    <div style="display:flex;align-items:center;gap:16px;">
+        <span class="logo">МедМебель</span>
+        <h1>Расчёт материала</h1>
+    </div>
+</div>
+<div class="card">
+    <p>Результат расчёта: <strong>{{ result }}</strong></p>
+    <p class="card-row muted">Если -1 — переданы некорректные данные.</p>
+</div>
+<a href="{% url 'partner_list' %}" class="back-link">← Назад</a>
+{% endblock %}
